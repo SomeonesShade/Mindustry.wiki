@@ -74,8 +74,10 @@
 * Applies to drills, pumps, factories, power-generators, etc.
 
 #### Ramper
-* A descriptor of a building that has low initial cost (usually item cost), but high consumption rates.
+* A descriptor of a building that has low initial cost (usually item cost) but restricted in some way.
+* The restrictions are usually high consumption rates or by making it limited on where it can be placed.
 
 #### Scaler
-* A descriptor of a building that has high initial cost, but low consumption rates. 
+* A descriptor of a building that has high initial cost but not bounded by requirements (usually low consumption rates). 
+* These are often resource dumps or sinks and are usually tile or consumption efficient.
 ___
