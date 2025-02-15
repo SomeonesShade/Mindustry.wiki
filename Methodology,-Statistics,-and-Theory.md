@@ -21,26 +21,40 @@ ___
 * Refers to the general progression and speed of a game, on how players maximize the time given for strategic benefit.
 
 #### Actions Per Minute (APM)
-* From the PvP community, a general measurement on the attention a player can give at any moment.
+* From the community, a general measurement on the attention a player can give at any moment.
+
+### Unit-Turret (Standard Terms)
+
+#### Damage
+#### Health
+#### Armor
+#### Rate of Fire (RoF)
+#### Damage Per Second (DPS)
+#### Range
+
 
 ### Unit-Turret
 
+#### Time To Kill (TTK)
+* From the community, refers to the amount of time a specific unit lives under a given defense or defending actor.  
+*"Serpulo has a much lower TTK compared to Erekir due to Erekir having higher hp values and low turret dps."*
+
 #### Overrange
-* Refers to interactions where a given actor (turret/unit) cannot engage due to being smaller than the effective range of another actor.
-* Examples include Corvus (v146) "overranging" Spectre. 
+* Refers to interactions where a given actor (turret/unit) cannot engage due to being smaller than the effective range of another actor.  
+*"Corvus (v146) currently overranges Spectre by having more range than it."* 
 
 #### Item Damage / DamagePerItem
-*damage\*ammoMultiplier/ammoPerShot*
+*damage/item* `[damage*ammoMultiplier/ammoPerShot]`
 * General measurement of how much damage a singular item of a given type can deal.
 
 #### Vitality 
-*hp\*speed, hp\*tiles/sec*
+*hp\*speed, hp\*tiles/sec* `[unitHP*speed(code)*8]`
 * A general measure of the survivability of a unit
 * Divide it by the defensive dps to calculate the tiles a unit can travel
 
 #### Distance from Defense (DFD) 
 *tiles* `[DefenseRange - GroupVitality/TotalDefenseDPS]`
-* The distance where a group of units died, a general measurement that takes into account the effect of range with dps
+* The distance where a group of units died, a general measurement that takes into account the effect of range with dps.
 
 #### Maximal Defense Damage (MDD)
 * Tied to turret range, refers to the maximum damage of a full defense (all turrets placed) can deal to a singular unit with a DFD of 0 tiles.
@@ -51,4 +65,10 @@ ___
 *output/sec (ips, i/s; lu/s; pu/s; etc.)*
 * The general output of a building
 * Applies to drills, pumps, factories, power-generators, etc.
+
+#### Ramper
+* A descriptor of a building that has low initial cost (usually item cost), but high consumption rates.
+
+#### Scaler
+* A descriptor of a building that has high initial cost, but low consumption rates. 
 ___
