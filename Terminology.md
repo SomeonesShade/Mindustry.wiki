@@ -1,4 +1,3 @@
-## Terminology:
 ### General
 
 #### Tempo / Pacing
