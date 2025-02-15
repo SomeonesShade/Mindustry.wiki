@@ -1,4 +1,4 @@
-## Metodology
+## Methodology
 A lot of the analysis I make are mostly comparative. 
 * What's are the better options?
 * What should the minimum performance of a turret be? (a content's floor) or its at most performance? (a content's ceiling).
@@ -9,10 +9,22 @@ Zeniths (v146) are too strong compared to the rest of the T3 by having one of th
 Steam Generators are better than Combustion Generation in Power-Efficiency by providing more power yield per coal.
 
 Niches are created from these comparisons and their metrics.  
-From tech level, stats, or cost, Metrics and Qualitative Aspects give a given piece of content its use.  
+From tech level, stats, or cost, Metrics and Qualitative Aspects give a given piece of content its use.
 
 The main goal of balancing is to make content usable, as in by making choices matter at certain scenarios.  
 The main goal of game design is to make the game **fun**, this supersedes any balancing if in conflict.
+
+### Serpulo Methodology:
+Current Approach is to Make PVP Production Tempo match Eradication Wave Tempo,
+Try to match campaign research progression similar enough,
+Try not affect campaign maps as much as possible.
+Make Titanium Tech for Units via Pulsar's Shielding to differentiate Copper Tier and Titanium Tier.
+
+Axioms:
+One Dagger shouldn't outrange One Duo
+Alternate Ammunition should be given usage
+The differences between air and ground defenses should be only by cost in the earlygame
+
 ___
 ## Terminology:
 ### General
@@ -23,7 +35,31 @@ ___
 #### Actions Per Minute (APM)
 * From the community, a general measurement on the attention a player can give at any moment.
 
-### Unit-Turret (Standard Terms)
+#### Accelerated
+* Descriptor for game modes or conditions where Tempo is high, and APM matters so much more.
+* Examples Include: PvP, Eradication Campaign for Sector Capture, Low Timer Survival/Attack
+
+#### Expansionist
+* Descriptor for game modes or conditions where space isn't a large restriction.
+* Examples Include: HexPvP
+
+#### Restricted
+* Descriptor for game modes or conditions where space is limited.
+* Examples Include: Optimization of Captured Sectors, Attack under Tech Lock
+
+#### Tech
+* Refers to the content accessible at a given stage.
+
+#### Tier
+* Refers to the current raw resource accessible, usually drilled or pumped.
+* Usually for raw resources that unlocks a major part of the tech tree, although can be extended to any raw resource.
+
+#### Tech Lock
+* Refers to when a map or game mode restricts access to certain parts of the tech tree for pacing control, map balancing, or as a gimmick.
+* Usually by affecting resource accessibility or directly by banning blocks.
+
+
+### Unit-Turret (Familiar Background Terms)
 
 #### Damage
 #### Health
