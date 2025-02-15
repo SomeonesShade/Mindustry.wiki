@@ -5,9 +5,11 @@ A lot of the analysis I make are mostly comparative.
 
 As an example...   
 Graphite ripples should be better than graphite hails under the same space and against the same units.  
-Zeniths (v146) are too strong compared to the rest of the T3 by having one of the highest vitality metrics, and by being able to deal more economical cost and damage, under similar costing defenses and same unit sizes.
+Zeniths (v146) are too strong compared to the rest of the T3 by having one of the highest vitality metrics, and by being able to deal more economical cost and damage, under similar costing defenses and same unit sizes.  
+Steam Generators are better than Combustion Generation in Power-Efficiency by providing more power yield per coal.
 
-Niches are created from these comparisons and their metrics. Metrics and Qualitative Aspects give a given piece of content its use.
+Niches are created from these comparisons and their metrics.  
+From tech level, stats, or cost, Metrics and Qualitative Aspects give a given piece of content its use.  
 
 The main goal of balancing is to make content usable, as in by making choices matter at certain scenarios.  
 The main goal of game design is to make the game **fun**, this supersedes any balancing if in conflict.
