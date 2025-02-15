@@ -14,7 +14,7 @@ From tech level, stats, or cost, Metrics and Qualitative Aspects give a given pi
 The main goal of balancing is to make content usable, as in by making choices matter at certain scenarios.  
 The main goal of game design is to make the game **fun**, this supersedes any balancing if in conflict.
 ___
-## Terms:
+## Terminology:
 ### General
 
 #### Tempo / Pacing
