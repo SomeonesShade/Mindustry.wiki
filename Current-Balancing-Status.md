@@ -1,14 +1,14 @@
 ## Turrets
-#### Duo
+### Duo
 range buff and alt ammo buff  
 [] TODO reevaluate: dagger duo interaction
 
-#### Scatter
+### Scatter
 nerf to slightly match more for duo/salvo
 
-#### Scorch
+### Scorch
 nerf the cost of it, but added very, very long burn times
 
-#### Arc
+### Arc
 
-#### Hail
+### Hail
