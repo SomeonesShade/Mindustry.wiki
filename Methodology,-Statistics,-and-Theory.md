@@ -15,14 +15,14 @@ The main goal of balancing is to make content usable, as in by making choices ma
 The main goal of game design is to make the game **fun**, this supersedes any balancing if in conflict.
 
 ### Serpulo Methodology:
-Current Approach is to Make PVP Production Tempo match Eradication Wave Tempo,
-Try to match campaign research progression similar enough,
-Try not affect campaign maps as much as possible.
-Make Titanium Tech for Units via Pulsar's Shielding to differentiate Copper Tier and Titanium Tier.
+Current Approach is to Make PVP Production Tempo match Eradication Wave Tempo,  
+Try to match campaign research progression similar enough,  
+Try not affect campaign maps as much as possible.  
+Make Titanium Tech for Units via Pulsar's Shielding to differentiate Copper Tier and Titanium Tier.  
 
 Axioms:
-One Dagger shouldn't outrange One Duo
-Alternate Ammunition should be given usage
-The differences between air and ground defenses should be only by cost in the earlygame
+One Dagger shouldn't outrange One Duo  
+Alternate Ammunition should be given usage  
+The differences between air and ground defenses should be only by cost in the earlygame  
 
 ___
