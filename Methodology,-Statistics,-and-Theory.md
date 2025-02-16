@@ -20,7 +20,7 @@ Try to match campaign research progression similar enough,
 Try not affect campaign maps as much as possible.  
 Make Titanium Tech for Units via Pulsar's Shielding to differentiate Copper Tier and Titanium Tier.  
 
-Axioms:
+Axioms:  
 One Dagger shouldn't outrange One Duo  
 Alternate Ammunition should be given usage  
 The differences between air and ground defenses should be only by cost in the earlygame  
