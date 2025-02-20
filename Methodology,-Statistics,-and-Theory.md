@@ -25,16 +25,17 @@ One Dagger shouldn't outrange One Duo
 Alternate Ammunition should be given usage  
 The differences between air and ground defenses should be only by cost in the earlygame, and the dps/tile metric shouldnt be too intense
 
-#### Comparative Analysis (Turret)
+#### Comparative Analysis (Space-Turret)
+Goals:
+Make comparisons to be tested on and then change required stats accordingly.
 
-Get a desired comparison to evaluate on...  
+Get a desired comparison to evaluate on [Examples]...  
 (graph ripple > graph hail): DPS or TTK, DFD  
 (graph ripple < graph hail): Setup Cost, Ammunition Cost  
 
-
 For Space Constraint Testing:  
 Create two defenses for each turret that:  
-- occupies the same space
+- occupies the same space [the constraint]
 - is against the same unit composition
 - has the same external factors (menders, overdrive)
 - all logistic blocks (vaults, conveyors, etc.) are already prefilled with items
@@ -48,7 +49,17 @@ Record the metrics to be compared against, which may be:
 Check if the results are under the desired outcome...  
 If not, change the stats and repeat.
 
+#### Tempo Analysis [TODO]
 
-#### Tempo Analysis
-TODO
+
+Pick two turrets to compare against...
+Have the unit composition at DFD = 0
+Convert defense cost into time, accounting the setup cost, ammo cost, and build time.  
+Compare it against unit mobilization cost.  
+Find points of interest/breakpoints.  
+Use the created metric (Tempo Cost:  Time() -  ), then check if its desired
+
+Ad-hoc procedure from comparative analysis...  
+Used to convert defense cost (defense and item) into time, and use it to compare against unit mobilization
+
 ___
