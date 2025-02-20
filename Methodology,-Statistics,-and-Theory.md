@@ -47,7 +47,7 @@ Record the metrics to be compared against, which may be:
 - DFD
 
 Check if the results are under the desired outcome...  
-If not, change the stats and repeat.
+If not, change the stats and repeat until desired outcome is reached.
 
 #### Tempo Analysis [TODO]
 
