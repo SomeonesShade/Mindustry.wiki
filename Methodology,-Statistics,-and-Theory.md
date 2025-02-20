@@ -25,7 +25,7 @@ One Dagger shouldn't outrange One Duo
 Alternate Ammunition should be given usage  
 The differences between air and ground defenses should be only by cost in the earlygame, and the dps/tile metric shouldnt be too intense
 
-#### Comparative Analysis (Space-Turret)
+#### Comparative Analysis (Space-Turret) [TODO, still need to refurbish]
 Goals:
 Make comparisons to be tested on and then change required stats accordingly.
 
@@ -49,7 +49,7 @@ Record the metrics to be compared against, which may be:
 Check if the results are under the desired outcome...  
 If not, change the stats and repeat until desired outcome is reached.
 
-#### Tempo Analysis [TODO]
+#### Tempo Analysis [TODO, not done yet on the field to see if it works or not]
 
 
 Pick two turrets to compare against...
