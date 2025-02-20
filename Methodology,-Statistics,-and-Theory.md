@@ -20,9 +20,35 @@ Try to match campaign research progression similar enough,
 Try not affect campaign maps as much as possible.  
 Make Titanium Tech for Units via Pulsar's Shielding to differentiate Copper Tier and Titanium Tier.  
 
-Axioms:  
+#### Axioms:  
 One Dagger shouldn't outrange One Duo  
 Alternate Ammunition should be given usage  
-The differences between air and ground defenses should be only by cost in the earlygame  
+The differences between air and ground defenses should be only by cost in the earlygame, and the dps/tile metric shouldnt be too intense
 
+#### Comparative Analysis (Turret)
+
+Get a desired comparison to evaluate on...  
+(graph ripple > graph hail): DPS or TTK, DFD  
+(graph ripple < graph hail): Setup Cost, Ammunition Cost  
+
+
+For Space Constraint Testing:  
+Create two defenses for each turret that:  
+- occupies the same space
+- is against the same unit composition
+- has the same external factors (menders, overdrive)
+- all logistic blocks (vaults, conveyors, etc.) are already prefilled with items
+
+Record the metrics to be compared against, which may be:
+- TTK
+- Setup Cost
+- Ammunition Cost (Items)
+- DFD
+
+Check if the results are under the desired outcome...  
+If not, change the stats and repeat.
+
+
+#### Tempo Analysis
+TODO
 ___
