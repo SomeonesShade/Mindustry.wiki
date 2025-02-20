@@ -5,9 +5,13 @@ There may be significant changes after posting as I'm developing more ways to pi
 While the intention for how the nerfs/buffs go would likely be the same, but the implementation is another story.
 
 I feel like I have to set the standard now with ammo nerfs across the board as Tempo Analysis is now being developed... And how the unit vs turret setups would go...
+
+**Thoughts:**
 - I keep thinking on how to make successful defenses costly in the right way and how to make early breaches not too devastating for ground.
 - Then into how could I make it into something devastating but limited?
 - How would Air vs Ground Dynamics go? Scatter vs Salvo/Duo, Flares... Daggers...
+- Ammo Efficiency?
+- Eradication Survival, Normal PVP, and Eradication Attack. HowHowHowHow
 
 There is a lot of thoughts and why I haven't made a lot of changes recently, since I need to set a foundation for how T3+ would go.
 
