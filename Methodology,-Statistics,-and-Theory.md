@@ -49,7 +49,7 @@ Record the metrics to be compared against, which may be:
 Check if the results are under the desired outcome...  
 If not, change the stats and repeat until desired outcome is reached.
 
-#### Tempo Analysis [TODO, not done yet on the field to see if it works or not]
+#### Tempo Analysis [TODO, not done yet on the field to see if it works or not, mainly incomplete]
 
 
 Pick two turrets to compare against...
