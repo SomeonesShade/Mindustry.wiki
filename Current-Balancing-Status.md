@@ -1,5 +1,7 @@
 # Plans
 
+CLEAR EVERYTHING. It may be changed./page have a diff purpose
+
 There may be significant changes after posting as I'm developing more ways to pinpoint issues and rethinking how changes would go.
 
 While the intention for how the nerfs/buffs go would likely be the same, but the implementation is another story.
