@@ -5,3 +5,8 @@ Currently so far this will act as a place where I put some of my thoughts revolv
 ## In progress:
 
 Ammo Consumption Nerfs
+
+## TODO:
+
+Implement Activation Delay properly
+Ripple Centered shooting?
