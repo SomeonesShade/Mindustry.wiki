@@ -29,7 +29,7 @@ Ripple Centered Targeting
 Naval Changes (If Any, may be dedicated for a separate entry)  
 Adjust Production Rates similar to Erad, but Ceil'd by Tempo Analysis  
 Implement Wreck Health Multiplier  
-Air vs Ground Testing (Tempo Analysis)  
+Air vs Ground Testing (Tempo Analysis) [Crash Damage, Wreck Health, Item Bombing]  
 Adjust Boost Speed of Nova/Pulsar  
 Mining Nerfs? (May be separate)  
 Possible Way to Address Wall Spam? (or any block spam really)  
