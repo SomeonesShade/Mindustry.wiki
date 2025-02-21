@@ -14,8 +14,7 @@ Ammo Consumption Nerfs
 * Adjust Production Rates similar to Erad, but Ceil'd by Tempo Analysis  
 * Air vs Ground Testing (Tempo Analysis)  
 * Polish Changes  
-
-
+.
 * Publish Jar  
 * Receive Feedback and Adjust  
 * Create Draft for Suggestion Post/PR  
