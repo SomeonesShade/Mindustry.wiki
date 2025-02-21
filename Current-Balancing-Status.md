@@ -17,7 +17,8 @@ Retusa Weapon Change
 ## In progress:
 
 Ammo Consumption Nerfs  
-Arc/Lancer Rebalancing Pt. 2
+Arc/Lancer Rebalancing Pt. 2  
+Wave Adjustments
 
 
 ## TODO:
