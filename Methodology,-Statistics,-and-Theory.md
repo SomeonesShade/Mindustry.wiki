@@ -23,7 +23,6 @@ Make Titanium Tech for Units via Pulsar's Shielding to differentiate Copper Tier
 #### Axioms:  
 One Dagger shouldn't outrange One Duo  
 Alternate Ammunition should be given usage  
-The differences between air and ground defenses should be only by cost in the earlygame, and the dps/tile metric shouldnt be too intense
 
 #### Comparative Analysis (Space-Turret) [TODO, still need to refurbish]
 Goals:
