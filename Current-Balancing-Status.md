@@ -23,6 +23,7 @@ Arc/Lancer Rebalancing Pt. 2
 ## TODO:
 
 Implement Activation Delay Properly  
+Shock Mine Nerf  
 Adding Values for Activation Delay  
 Ripple Centered Targeting  
 Naval Changes (If Any, may be dedicated for a separate entry)  
@@ -31,6 +32,7 @@ Implement Wreck Health Multiplier
 Air vs Ground Testing (Tempo Analysis)  
 Adjust Boost Speed of Nova/Pulsar  
 Mining Nerfs? (May be separate)  
+Possible Way to Address Wall Spam? (or any block spam really)  
 Reevaluate Changes  
 Polish Changes  
 
