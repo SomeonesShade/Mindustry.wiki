@@ -29,7 +29,7 @@ Naval Changes (If Any, may be dedicated for a separate entry)
 Adjust Production Rates similar to Erad, but Ceil'd by Tempo Analysis  
 Implement Wreck Health Multiplier  
 Air vs Ground Testing (Tempo Analysis)  
-Adjust Boost Speed of Nova/Pulsar
+Adjust Boost Speed of Nova/Pulsar  
 Mining Nerfs? (May be separate)  
 Reevaluate Changes  
 Polish Changes  
