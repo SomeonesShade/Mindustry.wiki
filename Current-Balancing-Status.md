@@ -8,7 +8,7 @@ Ripple Buff
 Crawler Rebalancing  
 Nova/Pulsar Support Aspect Buffs  
 Factory Cost and Build-Req. Adjustments (T1-T2)  
-Severe Arc/Lancer Nerfs  
+Arc/Lancer Power Nerfs  
 Implemented Same Heal Mult for Repair Field Ability  
 Implemented Multiplier for Item Effects on Death (Item Bombing)  
 Scatter and Air Nerf to lower difference from ground...  
@@ -17,7 +17,6 @@ Retusa Weapon Change
 ## In progress:
 
 Ammo Consumption Nerfs  
-Arc/Lancer Rebalancing Pt. 2  
 Wave Adjustments
 Core and Factory HP buff
 
