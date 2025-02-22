@@ -17,15 +17,15 @@ Retusa Weapon Change
 ## In progress:
 
 Ammo Consumption Nerfs  
-Wave Adjustments
+Wave Adjustments  
 Core and Factory HP buff
 
 
 ## TODO:
 
-Implement Activation Delay Properly  
+Implement Activation Time Properly  
 Shock Mine Nerf  
-Adding Values for Activation Delay  
+Adding Values for Activation Time  
 Ripple Centered Targeting  
 Naval Changes (If Any, may be dedicated for a separate entry)  
 Adjust Production Rates similar to Erad, but Ceil'd by Tempo Analysis  
