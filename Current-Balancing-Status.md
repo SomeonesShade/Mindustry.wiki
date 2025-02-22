@@ -19,6 +19,7 @@ Retusa Weapon Change
 Ammo Consumption Nerfs  
 Arc/Lancer Rebalancing Pt. 2  
 Wave Adjustments
+Core and Factory HP buff
 
 
 ## TODO:
