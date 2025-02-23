@@ -14,14 +14,14 @@ Implemented Multiplier for Item Effects on Death (Item Bombing)
 Scatter and Air Nerf to lower difference from ground...  
 Retusa Weapon Change  
 
-## In progress:
+## In Progress
 
 Ammo Consumption Nerfs  
 Wave Adjustments  
 Core and Factory HP buff
 
 
-## TODO:
+## TODO
 
 Implement Activation Time Properly  
 Shock Mine Nerf  
