@@ -41,6 +41,9 @@ Create Draft for Suggestion Post/PR
 Review  
 Publish  
 
+Fix Maps with the damaged look of production buildings  
+Fix Campaign Maps if broken due to changes
+
 ## Seperate PR/Shelved
 Parallax Fundamental Rework  
 Significant Naval Rework (dealing with overrange issues)  
