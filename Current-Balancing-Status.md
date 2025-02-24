@@ -7,6 +7,7 @@ Salvo Buff
 Ripple Buff  
 Crawler Rebalancing  
 Nova/Pulsar Support Aspect Buffs  
+Nova/Pulsar Boost Speed Buffs (reeval? not sure)  
 Factory Cost and Build-Req. Adjustments (T1-T2)  
 Arc/Lancer Power Nerfs  
 Implemented Same Heal Mult for Repair Field Ability  
