@@ -13,23 +13,24 @@ Implemented Same Heal Mult for Repair Field Ability
 Implemented Multiplier for Item Effects on Death (Item Bombing)  
 Scatter and Air Nerf to lower difference from ground...  
 Retusa Weapon Change  
+Ammo Consumption Nerfs  
+Wave Adjustments  
+Core and Factory HP buff  
 
 ## In Progress
 
-Ammo Consumption Nerfs  
-Wave Adjustments  
-Core and Factory HP buff
-
+Implement Wreck Health Multiplier  
+Implement Activation Time Properly  
+Shock Mine Activation Nerf  
+Adding Values for Activation Time  
 
 ## TODO
 
-Implement Activation Time Properly  
-Shock Mine Nerf  
-Adding Values for Activation Time  
-Ripple Centered Targeting  
+Core Armor?  
+Wave Water/Cyro also having pierce? (might be too strong)  
+Ripple Centered Targeting, Ammo Eff Nerfs  
 Poly,Mega,Nova,Pulsar,Quasar... have heal amount not just heal percentage  
 Adjust Production Rates similar to Erad, but Ceil'd by Tempo Analysis  
-Implement Wreck Health Multiplier  
 Air vs Ground Testing (Tempo Analysis) [Crash Damage, Wreck Health, Item Bombing]  
 Adjust Boost Speed of Nova/Pulsar  
 Reevaluate Changes  
