@@ -17,10 +17,10 @@ Retusa Weapon Change
 Ammo Consumption Nerfs  
 Wave Adjustments  
 Core and Factory HP buff  
+Implemented Wreck Health Multiplier  
 
 ## In Progress
 
-Implement Wreck Health Multiplier  
 Implement Activation Time Properly  
 Shock Mine Activation Nerf  
 Adding Values for Activation Time  
