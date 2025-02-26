@@ -24,6 +24,7 @@ Implemented Wreck Health Multiplier
 Implement Activation Time Properly  
 Shock Mine Activation Nerf  
 Adding Values for Activation Time  
+Add Activation Effect?  
 
 ## TODO
 
