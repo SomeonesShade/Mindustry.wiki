@@ -25,6 +25,7 @@ Implement Activation Time Properly
 Shock Mine Activation Nerf  
 Adding Values for Activation Time  
 Add Activation Effect?  
+Stat Display  
 
 ## TODO
 
