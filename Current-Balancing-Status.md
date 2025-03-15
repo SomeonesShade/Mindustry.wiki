@@ -57,3 +57,4 @@ Dynamic Unit Cap that increases for certain unit types/tiers only
 Any changes beyond Plast/T3 (pt. 2/3)  
 Possible Way to Address Wall Spam (or any block spam really)  
 Mining Nerfs? (May be separate)  
+Make a way to display block status in the tab above the block/building selection on hover
