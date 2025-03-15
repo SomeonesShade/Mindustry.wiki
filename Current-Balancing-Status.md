@@ -19,19 +19,21 @@ Wave Adjustments
 Core and Factory HP buff  
 Implemented Wreck Health Multiplier  
 
-## In Progress
-
+[Incomplete]  
 Implement Activation Time Properly  
-Shock Mine Activation Nerf  
 Adding Values for Activation Time  
 Add Activation Effect?  
+
+## In Progress
+
+Ripple Centered Targeting, Ammo Eff Nerfs  
+Shock Mine Activation Nerf  
 Stat Display  
 
 ## TODO
 
 Core Armor?  
 Wave Water/Cyro also having pierce? (might be too strong)  
-Ripple Centered Targeting, Ammo Eff Nerfs  
 Poly,Mega,Nova,Pulsar,Quasar... have heal amount not just heal percentage  
 Adjust Production Rates similar to Erad, but Ceil'd by Tempo Analysis  
 Air vs Ground Testing (Tempo Analysis) [Crash Damage, Wreck Health, Item Bombing]  
