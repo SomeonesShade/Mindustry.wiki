@@ -23,6 +23,7 @@ Implemented Wreck Health Multiplier
 Implement Activation Time Properly  
 Adding Values for Activation Time  
 Add Activation Effect?  
+Adjust Boost Speed of Nova/Pulsar  
 
 ## In Progress
 
@@ -37,7 +38,6 @@ Wave Water/Cyro also having pierce? (might be too strong)
 Poly,Mega,Nova,Pulsar,Quasar... have heal amount not just heal percentage  
 Adjust Production Rates similar to Erad, but Ceil'd by Tempo Analysis  
 Air vs Ground Testing (Tempo Analysis) [Crash Damage, Wreck Health, Item Bombing]  
-Adjust Boost Speed of Nova/Pulsar  
 Reevaluate Changes  
 Polish Changes  
 
