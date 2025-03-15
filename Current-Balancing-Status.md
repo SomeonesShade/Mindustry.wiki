@@ -18,16 +18,16 @@ Ammo Consumption Nerfs
 Wave Adjustments  
 Core and Factory HP buff  
 Implemented Wreck Health Multiplier  
+Ripple Centered Targeting, Ammo Eff Nerfs  
+Adjust Boost Speed of Nova/Pulsar  
 
 [Incomplete]  
 Implement Activation Time Properly  
 Adding Values for Activation Time  
 Add Activation Effect?  
-Adjust Boost Speed of Nova/Pulsar  
 
 ## In Progress
 
-Ripple Centered Targeting, Ammo Eff Nerfs  
 Shock Mine Activation Nerf  
 Stat Display  
 
