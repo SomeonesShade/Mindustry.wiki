@@ -33,6 +33,7 @@ Stat Display
 
 ## TODO
 
+Implement Damage Drop Off (a lambda for the drop off func im assuming? or has an initial full damage range then the start of the damage drop off) Primarily for Scorch
 Core Armor?  
 Wave Water/Cyro also having pierce? (might be too strong)  
 Poly,Mega,Nova,Pulsar,Quasar... have heal amount not just heal percentage  
