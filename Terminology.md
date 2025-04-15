@@ -35,18 +35,18 @@
 ### Unit-Turret (Familiar Background Terms)
 
 #### Damage
-* The amount of hitpoints that will be deducted on an opposing entity.
+* The amount of hitpoints that will be deducted on an opposing entity.  
 *"This bullet deals 9 damage."*
 
 #### Health
 * The amount of hitpoints an entity has.
-* When the health is below 0, it "dies."
+* When the health is below 0, it "dies."  
 *"It takes 150 damage to kill my unit."*
 
 #### Armor
 * An amount that is subtracts incoming damage toward an entity.
 * This is applied to both splash damage and direct damage.
-* Currently (v147), can only reduce at most by 90%.
+* Currently (v147), can only reduce at most by 90%.  
 *"This unit's 5 armor reduced bullet's damage into from 10 to 5."*
 
 #### Rate of Fire / Fire Rate (RoF)
@@ -66,7 +66,7 @@
 * When an air unit dies, it leaves a "wreck" that can absorb damage with its health.
 
 #### Item Bombing
-* A strategy that utilizes a phenomenon, where in any unit holding an item with a high attribute, such as explosiveness, dies, it causes an effect, such as an explosion, on where the unit died.
+* A strategy that utilizes a phenomenon, where in any unit holding an item with a high attribute, such as explosiveness, dies, it causes an effect, such as an explosion, on where the unit died.  
 *"My enemy's item bombing caused a fire inside my coal patch."* 
 
 #### Time To Kill (TTK)
@@ -87,8 +87,8 @@
 
 #### Vitality 
 *hp\*speed, hp\*tiles/sec* `[unitHP*speed(code)*8]`
-* A general measure of the survivability of a unit
-* Divide it by the defensive dps to calculate the tiles a unit can travel
+* A general measure of the survivability of a unit.
+* Divide it by the defensive dps to calculate the tiles a unit can travel.
 
 #### Distance from Defense (DFD) 
 *tiles* `[DefenseRange - GroupVitality/TotalDefenseDPS]`
