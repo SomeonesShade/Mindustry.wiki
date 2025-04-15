@@ -32,6 +32,14 @@
 #### Asymptotic
 * Refers to a behavior or entity that gets better eventually as the game duration increases.
 
+#### Frames Per Second (FPS)
+* As stated, it refers to the number of frames the game runs in an individual's computer in a given second.
+* Certain entities are affected by this.
+
+#### Ticks Per Second (TPS)
+* Similar to FPS, this is the number of ticks the game runs in a server.
+* For multiplayer, this is what affects certain entities similar to FPS.
+
 ### Unit-Turret (Familiar Background Terms)
 
 #### Damage
@@ -112,4 +120,8 @@
 * A descriptor of a building that has high initial cost but not bounded by requirements (usually low consumption rates). 
 * These are often resource dumps or sinks and are usually tile or consumption efficient.
 * Is inherently asymptotic.
+
+#### TPS Resistance
+* A general notion on how much an entity, more commonly associated with blocks or certain schematics, can still be effective or functional as TPS decreases or approaches 0.  
+*"Liquid tanks are more TPS resistant than liquid routers because they have a higher storage capacity."*
 ___
