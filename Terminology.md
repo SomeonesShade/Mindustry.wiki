@@ -66,7 +66,7 @@
 * When an air unit dies, it leaves a "wreck" that can absorb damage with its health.
 
 #### Item Bombing
-* A strategy that utilizes a phenomenon, where in any unit holding an item with a high attribute, such as explosiveness, dies, it causes an effect, such as an explosion, on where the unit died.  
+* A strategy that utilizes a phenomenon, where in any unit that dies while holding an item with a high attribute, such as explosiveness, that unit causes an effect, such as an explosion, on where the unit died.  
 *"My enemy's item bombing caused a fire inside my coal patch."* 
 
 #### Time To Kill (TTK)
