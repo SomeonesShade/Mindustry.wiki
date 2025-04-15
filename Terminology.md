@@ -12,7 +12,7 @@
 
 #### Expansionist
 * Descriptor for game modes or conditions where space isn't a large restriction.
-* Examples Include: HexPvP
+* Examples Include: HexPvP, Eviction
 
 #### Restricted
 * Descriptor for game modes or conditions where space is limited.
