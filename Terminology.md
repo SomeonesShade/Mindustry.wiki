@@ -30,19 +30,44 @@
 * Usually by affecting resource accessibility or directly by banning blocks.
 
 #### Asymptotic
-* Refers to a behavior that gets better eventually as the game duration increases
+* Refers to a behavior that gets better eventually as the game duration increases.
 
 ### Unit-Turret (Familiar Background Terms)
 
 #### Damage
-#### Health
-#### Armor
-#### Rate of Fire (RoF)
-#### Damage Per Second (DPS)
-#### Range
+* The amount of hitpoints that will be deducted on an opposing entity.
+*"This bullet deals 9 damage."*
 
+#### Health
+* The amount of hitpoints an entity has.
+* When the health is below 0, it "dies."
+*"It takes 150 damage to kill my unit."*
+
+#### Armor
+* An amount that is subtracts incoming damage toward an entity.
+* This is applied to both splash damage and direct damage.
+* Currently (v147), can only reduce at most by 90%.
+*"This unit's 5 armor reduced bullet's damage into from 10 to 5."*
+
+#### Rate of Fire / Fire Rate (RoF)
+* The number of bullets fired every second.
+
+#### Damage Per Second (DPS)
+*damage/second* `[damage*RoF]`
+* The amount of damage dealt every second.
+
+#### Range
+*tiles*
+* The number of tiles that an entity's distance has at maximum to be fired at.
 
 ### Unit-Turret
+
+#### Wreck Health
+* When an air unit dies, it leaves a "wreck" that can absorb damage with its health.
+
+#### Item Bombing
+* A strategy that utilizes a phenomenon, where in any unit holding an item with a high attribute, such as explosiveness, dies, it causes an effect, such as an explosion, on where the unit died.
+*"My enemy's item bombing caused a fire inside my coal patch."* 
 
 #### Time To Kill (TTK)
 * From the community, refers to the amount of time a specific unit lives under a given defense or defending actor.  
@@ -52,9 +77,13 @@
 * Refers to interactions where a given actor (turret/unit) cannot engage due to being smaller than the effective range of another actor.  
 *"Corvus (v146) currently overranges Spectre by having more range than it."* 
 
-#### Item Damage / DamagePerItem
+#### Item Damage / DamagePerItem / Ammo Efficiency
 *damage/item* `[damage*ammoMultiplier/ammoPerShot]`
 * General measurement of how much damage a singular item of a given type can deal.
+
+#### Turret Space Efficiency
+*DPS/tiles* `[(damage/second)/spaceOccupied]`
+* General measurement of how much damage per second an area has given a fixed space.
 
 #### Vitality 
 *hp\*speed, hp\*tiles/sec* `[unitHP*speed(code)*8]`
