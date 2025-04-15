@@ -58,15 +58,29 @@
 *"This unit's 5 armor reduced bullet's damage into from 10 to 5."*
 
 #### Rate of Fire / Fire Rate (RoF)
+*1/second* `[60/reload(code)]`
 * The number of bullets fired every second.
+Game Code Conversion:  
+For every 1 second there are 60 ticks, so to convert from ticks to seconds, use the conversion factor of [1 second/60 tick].  
+'1/(reload(code)[tick] * [1 second/60 tick]) -> 1/(reload(code)[second]/60) -> 60/reload(code) in 1/second.'
 
 #### Damage Per Second (DPS)
 *damage/second* `[damage*RoF]`
 * The amount of damage dealt every second.
 
 #### Range
-*tiles*
+*tile* `[range(code)/8]`
 * The number of tiles that an entity's distance has at maximum to be fired at.
+Game Code Conversion:  
+Every in-game tile inside the code has 8 world unit, so our conversion factor will be [1 tile/8 world unit].  
+'range(code) [world unit] * [1 tile/8 world unit] -> range(code)/8 in tile.'
+
+#### Speed
+*tile/second* `[speed(code)*7.5]`
+* The number of tiles a given moving entity can traverse in a given second.  
+Game Code Conversion:  
+Use the appropriate conversion units, [1 tile/8 world unit] and [1 second/60 tick] to convert appriopriately.  
+'speed(code) [world unit/tick] * [60 tick/1 second] * [1 tile/8 world unit] -> speed(code) * 60/8 [tile/second] -> speed(code)*7.5 in tiles per second.'
 
 ### Unit-Turret
 
@@ -94,7 +108,7 @@
 * General measurement of how much damage per second an area has given a fixed space.
 
 #### Vitality 
-*hp\*speed, hp\*tiles/sec* `[unitHP*speed(code)*8]`
+*hp\*speed, hp\*tiles/sec* `[unitHP*speed(code)*7.5]`
 * A general measure of the survivability of a unit.
 * Divide it by the defensive dps to calculate the tiles a unit can travel.
 
