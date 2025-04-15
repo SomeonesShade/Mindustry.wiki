@@ -59,7 +59,7 @@
 
 #### Rate of Fire / Fire Rate (RoF)
 *1/second* `[60/reload(code)]`
-* The number of bullets fired every second.
+* The number of bullets fired every second.  
 Game Code Conversion:  
 For every 1 second there are 60 ticks, so to convert from ticks to seconds, use the conversion factor of [1 second/60 tick].  
 '1/(reload(code)[tick] * [1 second/60 tick]) -> 1/(reload(code)[second]/60) -> 60/reload(code) in 1/second.'
@@ -70,7 +70,7 @@ For every 1 second there are 60 ticks, so to convert from ticks to seconds, use 
 
 #### Range
 *tile* `[range(code)/8]`
-* The number of tiles that an entity's distance has at maximum to be fired at.
+* The number of tiles that an entity's distance has at maximum to be fired at.  
 Game Code Conversion:  
 Every in-game tile inside the code has 8 world unit, so our conversion factor will be [1 tile/8 world unit].  
 'range(code) [world unit] * [1 tile/8 world unit] -> range(code)/8 in tile.'
