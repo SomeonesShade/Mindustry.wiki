@@ -29,6 +29,8 @@
 * Refers to when a map or game mode restricts access to certain parts of the tech tree for pacing control, map balancing, or as a gimmick.
 * Usually by affecting resource accessibility or directly by banning blocks.
 
+#### Asymptotic
+* Refers to a behavior that gets better eventually as the game duration increases
 
 ### Unit-Turret (Familiar Background Terms)
 
@@ -80,4 +82,5 @@
 #### Scaler
 * A descriptor of a building that has high initial cost but not bounded by requirements (usually low consumption rates). 
 * These are often resource dumps or sinks and are usually tile or consumption efficient.
+* Is inherently asymptotic.
 ___
