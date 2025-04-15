@@ -30,7 +30,7 @@
 * Usually by affecting resource accessibility or directly by banning blocks.
 
 #### Asymptotic
-* Refers to a behavior that gets better eventually as the game duration increases.
+* Refers to a behavior or entity that gets better eventually as the game duration increases.
 
 ### Unit-Turret (Familiar Background Terms)
 
