@@ -55,7 +55,7 @@
 * An amount that is subtracts incoming damage toward an entity.
 * This is applied to both splash damage and direct damage.
 * Currently (v147), can only reduce at most by 90%.  
-*"This unit's 5 armor reduced bullet's damage into from 10 to 5."*
+*"This unit's 5 armor reduced bullet's damage from 10 to 5."*
 
 #### Rate of Fire / Fire Rate (RoF)
 *1/second* `[60/reload(code)]`
