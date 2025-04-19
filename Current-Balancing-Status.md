@@ -1,4 +1,7 @@
-Need to restart, info is outdated
+Need to restart, info is outdated  
+Need to create a document that actually just lists down the explanations and changes I want to do, and a status bar
+
+todo: scorch adj and pyra scorch range buff
 
 ## Done
 Duo Range Buff  
