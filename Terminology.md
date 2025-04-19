@@ -1,3 +1,8 @@
+### Disclaimer
+This is just a set of terms/concepts that some I would have created to describe the certain aspects of the game in a concise way.  
+This doesn't cover every topic/term nor some of these terms would be used by other people (hence inside this personal wiki).  
+Still, I will likely use these terms in some of the suggestion posts I generate of in Mindustry Suggestions, or to be used in this Wiki.  
+
 ### General
 
 #### Tempo / Pacing
@@ -121,6 +126,18 @@ Use the appropriate conversion units, [1 tile/8 world unit] and [1 second/60 tic
 
 #### Maximal Defense Damage (MDD)
 * Tied to turret range, refers to the maximum damage of a full defense (all turrets placed) can deal to a singular unit with a DFD of 0 tiles.
+
+#### Effective Damage
+`[Unit DPS*(Unit Range - DFD)/Unit Speed]`
+* The amount of damage the unit has dealt against a defense.  
+
+#### Lead Time
+`[(Turret Range - Unit Range)/Unit Speed]` 
+* The amount of time it takes for one actor to get its range of another actor. Usually for turret and unit interactions.  
+
+#### Lead Damage
+`[Turret DPS * Lead Time]`  
+* The amount of damage an actor has dealt due to it having more range than the opposition actor.  
 
 ### Economical
 
