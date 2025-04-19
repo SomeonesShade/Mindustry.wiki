@@ -1,3 +1,5 @@
+Need to restart, info is outdated
+
 ## Done
 Duo Range Buff  
 Mender Nerfs  
