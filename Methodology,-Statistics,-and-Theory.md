@@ -1,3 +1,4 @@
+[Incomplete]  
 ## Methodology
 A lot of the analysis I make are mostly comparative. 
 * What's are the better options?
