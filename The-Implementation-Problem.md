@@ -93,7 +93,7 @@ But there are multiple tangible backlashes like...
 #### Cost-Benefit Framework
 The benefit of a balance change *(its impact)* must outweigh the cost due to tangible backlash.
 
-#### Schematic and Map Breaking
+### Schematic and Map Breaking
 
 These are changes that affect factories directly, and evaluated using Soft and Hard Breaks.
 
