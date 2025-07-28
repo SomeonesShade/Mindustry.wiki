@@ -76,6 +76,7 @@ For every 1 second there are 60 ticks, so to convert from ticks to seconds, use 
 
 #### Range
 *tile* `[range(code)/8]`
+* Also known as "Effective Range"
 * The number of tiles that an entity's distance has at maximum to be fired at.  
 
 Game Code Conversion:  
