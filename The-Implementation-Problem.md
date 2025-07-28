@@ -1,7 +1,7 @@
 [In progresss]
 This is a problem that deals on the secondary effects that affect which balancing decisions are more likely to be accepted.  
-### Developer Side
-#### Game Dev Appeal
+## Developer Side
+### Game Dev Appeal
 
 A balance change is like a suggestion post, so a lot of the considerations come from the developer's list.
 [Mindustry-Suggestions, Why I haven't implemented your suggestion yet](https://github.com/Anuken/Mindustry-Suggestions#why-i-havent-implemented-your-suggestion-yet)
@@ -47,7 +47,7 @@ The first 3 are your major considerations
 - Anything involving bringing back the old formation command system
 ```
 
-#### Code Implementability
+### Code Implementability
 
 If your balance change is hard to code in, it will not happen.
 
@@ -57,13 +57,12 @@ The chances of a mechanical balance change increases if you are able to make a p
 
 This factor is entirely dependent if you are able to code it in yourself. Unless, the change is good enough that creator himself would implement it (if they even have the time).
 
-### Community Side
+## Community Side
 
-#### General Backlash
+### General Backlash
 
 Not all balancing changes are going to be accepted as readily. 
-
-***Unfamilarity***
+#### Unfamilarity
 Unfamiliar things can be seen in a negative view. *(reference [When unfamiliarity sets minds against you | The Research Agency](https://www.theresearchagency.com/insights/unfamiliarity-sets-minds-against-you#top))*
 
 Not every update people will like. There will always be some who may not view a change as positive. 
@@ -72,15 +71,15 @@ Not every update people will like. There will always be some who may not view a 
 You can see here that even if a balance change is controversial, it is still possible to implement. However, we now need the terminology and the frameworks needed to answer on how to handle backlash.
 #### Discussion of Terminology and Frameworks
 
-***Soft Breaks***
+#### Soft Breaks
 Soft breaks are defined as changes that doesn't completely impair a give block's structure to function. At the end, it may no longer be the optimal schematic, but it will still work at the end.
 Examples include: Amount of Input-Requirement Changes, Output Amount Changes.
 
-***Hard Breaks***
+#### Hard Breaks
 Hard breaks are defined as changes that completely stops a schematic from functioning.
 Examples include: Input-Requirement Type Changes. 
 
-***Tangible Backlash***
+#### Tangible Backlash
 These are defined as what is being asked of the player when a balance change is impacted.
 There are some non tangible backlashes like...
 - Unfamiliarity
@@ -91,7 +90,7 @@ But there are multiple tangible backlashes like...
 - Game Pacing Changes
 - Clearness
 
-***Cost-Benefit Framework***
+#### Cost-Benefit Framework
 The benefit of a balance change *(its impact)* must outweigh the cost due to tangible backlash.
 
 #### Schematic and Map Breaking
@@ -102,7 +101,7 @@ The main question of this under the cost-benefit framework is... ***"is the bala
 
 Maps are also affected, as you can think of them as one big schematic operating in a base.
 
-***Case Analysis: Water Extractors (Wex)***
+#### Case Analysis: Water Extractors (Wex)
 
 Have you ever seen those T5s schems with a million wexes? or those impact schems? maybe every schem that requires water at mininum, from ABs, Multi-Presses, Oilex, Silicon-Crucible-Oilex, Differentials, Steam... the list goes on.
 
@@ -126,7 +125,7 @@ Fundamentaly, a lot of maps don't even feature any water tiles to begin with, so
 
 Ideally a better balance change would be ones that are much more softer, from power-requirement adjustments, to build-cost. Or maybe attacking other aspects like on how available they are in almost all tile-types? Who knows.
 
-#### Option Availability
-#### Game Pacing Changes
-#### Clearness
+### Option Availability
+### Game Pacing Changes
+### Clearness
 
