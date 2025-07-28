@@ -2,7 +2,6 @@
 I'll be referring to the "tech" not "tier" of blocks. By default, the "tech" would correspond to the unlockability/feasibility of usage.
 
 Any corrections would be done on a separate note and refer into here with a strikethrough then italicized? idk
-[[Someone's Shadow's Main Analysis#^cff5e2]] test if it works
 ## Section 1: General
 
 ### Main Dynamics: Turret - Unit
