@@ -2,7 +2,7 @@
 This is a problem that deals on the secondary effects that affect which balancing decisions are more likely to be accepted.  
 ## Developer Side
 ### Game Dev Appeal
-
+---
 A balance change is like a suggestion post, so a lot of the considerations come from the developer's list.
 [Mindustry-Suggestions, Why I haven't implemented your suggestion yet](https://github.com/Anuken/Mindustry-Suggestions#why-i-havent-implemented-your-suggestion-yet)
 ```
@@ -48,7 +48,7 @@ The first 3 are your major considerations
 ```
 
 ### Code Implementability
-
+---
 If your balance change is hard to code in, it will not happen.
 
 While usually, most balancing changes are easy to do (stat based balancing where numerical stat values are only altered), certain changes (such as mechanical balancing, where new features are added in) may not be feasible to implement. 
@@ -60,7 +60,7 @@ This factor is entirely dependent if you are able to code it in yourself. Unless
 ## Community Side
 
 ### General Backlash
-
+---
 Not all balancing changes are going to be accepted as readily. 
 #### Unfamilarity
 Unfamiliar things can be seen in a negative view. *(reference [When unfamiliarity sets minds against you | The Research Agency](https://www.theresearchagency.com/insights/unfamiliarity-sets-minds-against-you#top))*
@@ -69,8 +69,8 @@ Not every update people will like. There will always be some who may not view a 
 - The snek changes, [578 in agreement : 1056 in opposition, viewed on July 28, 2025](https://discord.com/channels/391020510269669376/513178557653188609/695649084895133766), and now in the faq, it has been removed. ["chaining together specific filter blocks for high throughput should never have been a valid strategy to begin with"](https://discord.com/channels/391020510269669376/396416151032299521/755785485301055599)
 
 You can see here that even if a balance change is controversial, it is still possible to implement. However, we now need the terminology and the frameworks needed to answer on how to handle backlash.
-#### Discussion of Terminology and Frameworks
-
+### Discussion of Terminology and Frameworks
+---
 #### Soft Breaks
 Soft breaks are defined as changes that doesn't completely impair a give block's structure to function. At the end, it may no longer be the optimal schematic, but it will still work at the end.
 Examples include: Amount of Input-Requirement Changes, Output Amount Changes.
@@ -94,7 +94,7 @@ But there are multiple tangible backlashes like...
 The benefit of a balance change *(its impact)* must outweigh the cost due to tangible backlash.
 
 ### Schematic and Map Breaking
-
+---
 These are changes that affect factories directly, and evaluated using Soft and Hard Breaks.
 
 The main question of this under the cost-benefit framework is... ***"is the balance change worth it if we are asking the players to recreate or adjust schematics and maps."***
@@ -121,11 +121,14 @@ What's your judgement?
 
 The change isn't that impactful enough to even tackle the Cost, so the balance change would be unsuccessful.
 
-Fundamentaly, a lot of maps don't even feature any water tiles to begin with, so the benefit may be completely absent for those.
+Fundamentally, a lot of maps don't even feature any water tiles to begin with, so the benefit may be completely absent for those.
 
 Ideally a better balance change would be ones that are much more softer, from power-requirement adjustments, to build-cost. Or maybe attacking other aspects like on how available they are in almost all tile-types? Who knows.
 
 ### Option Availability
+---
 ### Game Pacing Changes
+---
 ### Clearness
+---
 
