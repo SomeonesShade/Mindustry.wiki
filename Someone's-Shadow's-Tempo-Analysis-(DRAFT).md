@@ -30,6 +30,7 @@ Certain Units and Turrets lessen their weaknesses to this, making a potential pr
 - Overdrive benefits turrets more than units, as an increase to turret defense can push the unapproachable limit (when DFD of an attack doesn't improve as the amount of units increase) or the effective range / win-condition much more out of reach for unit attacks.
 ### Investigations and Problems
 
+\[TODO: NEED WORK ON ACCOUNTING FOR STAT BASED AFFECTS (INDIRECT)]
 Under PvP conditions...
 
 There is a resulting dynamic from the main dynamics above. (Based on discussion with RZ on Reactivity)
@@ -46,11 +47,15 @@ From this, you would expect ground defenses to have more cost per range to compe
 
 ***Right?***
 #### Problem: Severe Air and Ground Tempo Cost Discrepancy
-As elucidated above, there is a severe discrepancy between on how *costly* the two main branches have. The next sections would need to solve this problem in numerous ways.
+As elucidated above, there is a severe discrepancy between on how *costly* the two main branches have. This is a problem as it makes one branch have a huge economic impact against opposition compared to the other.
+
+The next sections would need to solve this problem in numerous ways.
 
 Possible Solutions:
-- (Turret) Ground Turret Cost Increase or Air Turret Cost Decrease (Production or Upfront)
+- (Turret) Ground Turret Cost Increase or Air Turret Cost Decrease 
+	- (Via Production or Upfront Directly, Or Indirectly Via Unit Performance)
 - (Unit) Air Unit Cost Increase or Ground Unit Cost Decrease (Production or Upfront)
+	- (Via Production or Upfront Directly, Or Indirectly Via Unit Performance)
 
 #### Problem: Build Speed, Reactivity, and Wall Spam
 Reactivity is a large issue as it does diminish the upfront cost of turrets It's usually via item feeding, removing wiring cost, or straight up place and spam via arcs/lancer.
@@ -60,6 +65,7 @@ Wall Spam is a main issue has build speed can be excessively high. Allowing to d
 *Inspiration: Think of PVZ, wall spam can shut down lanes which is why certain zombies can insta-kill. see: [Creeps20: A masterclass to Wall Plants](https://youtu.be/pofCxnAEM5U?si=bTdeKibddiGvTvKZ)*
 
 Possible Solutions:
+
 *(Direct)*
 - (Turret) Activation Time
 - (General) Minimum Construction Time
